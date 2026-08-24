@@ -23,7 +23,7 @@ Hello, I'm Iram. Computer Science student from Germany with an interest in data 
 
 ### 📚 Projects
 
-Welcome to my portfolio, where I showcase my projects in data analytics, Python, SQL, and data engineering.
+Welcome to my [portfolio](https://github.com/NBRayzeer/Main-Portfolio-), where I showcase my projects in data analytics, Python, SQL, and data engineering.
 
 ### 🛠️ Tools
 
