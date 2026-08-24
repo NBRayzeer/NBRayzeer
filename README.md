@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-Hello, I'm Iram. Computer Science student with an interest in data analytics, data engineering, and business applications of technology.
+Hello, I'm Iram. Computer Science student from Germany with an interest in data analytics, data engineering, and business applications of technology.
 
 - Working with data using SQL and Python.
 - Learning data cleaning and transformation with Pandas and Power Query.
@@ -34,4 +34,4 @@ Welcome to my portfolio, where I showcase my projects in data analytics, Python,
 
 ### 👋🏻 Connect with Me
 
-- LinkedIn
+- - [Linkedin](www.linkedin.com/in/iram-mustafa)
