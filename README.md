@@ -34,4 +34,4 @@ Welcome to my [portfolio](https://github.com/NBRayzeer/Main-Portfolio-), where I
 
 ### 👋🏻 Connect with Me
 
-- - [Linkedin](www.linkedin.com/in/iram-mustafa/)
+- - [Linkedin](https://www.linkedin.com/in/iram-mustafa/)
