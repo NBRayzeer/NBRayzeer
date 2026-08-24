@@ -34,4 +34,4 @@ Welcome to my portfolio, where I showcase my projects in data analytics, Python,
 
 ### 👋🏻 Connect with Me
 
-- - [Linkedin](www.linkedin.com/in/iram-mustafa)
+- - [Linkedin](www.linkedin.com/in/iram-mustafa/)
