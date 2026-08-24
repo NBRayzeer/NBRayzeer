@@ -1,4 +1,4 @@
-## Hi there 👋
+## Introducing Myself 🙋🏾‍♂️
 
 <!--
 **NBRayzeer/NBRayzeer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,24 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Hello, I'm Iram. Computer Science student with an interest in data analytics, data engineering, and business applications of technology.
+
+- Working with data using SQL and Python.
+- Learning data cleaning and transformation with Pandas and Power Query.
+- Exploring relational databases, data modelling, and ETL processes.
+- Experience working with HR systems, CRM systems, data quality, and reporting.
+
+### 📚 Projects
+
+Welcome to my portfolio, where I showcase my projects in data analytics, Python, SQL, and data engineering.
+
+### 🛠️ Tools
+
+- Language: Python, SQL, Haskell
+- Data: Pandas, Power Query, Excel
+- Database: MySQL
+- Visualization: Power BI
+
+### 👋🏻 Connect with Me
+
+- LinkedIn
